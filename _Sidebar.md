@@ -1,5 +1,3 @@
 * [Home](https://github.com/CatSkald/Roguelike/wiki)
-* Development
-    * [Release Notes](https://github.com/CatSkald/Roguelike/wiki/Release-Notes)
-* FAQ
+* [Release Notes](https://github.com/CatSkald/Roguelike/wiki/Release-Notes)
 * [Useful Resources](https://github.com/CatSkald/Roguelike/wiki/Useful-Resources)
