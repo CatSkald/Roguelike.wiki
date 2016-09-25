@@ -1,4 +1,4 @@
-#Useful resources that inspired and helped a lot
+##Useful resources that inspired and helped during development
 * [Hunt and Kill Algorithm](http://weblog.jamisbuck.org/2011/1/24/maze-generation-hunt-and-kill-algorithm) by Jamis Buck
   * DungeonGenerator implementation is based on this algorithm.
 * [D&D3.5 Random Dungeon Generator](http://www.myth-weavers.com/generate_dungeon.php)
