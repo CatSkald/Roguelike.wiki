@@ -2,6 +2,7 @@
 + Dungeon Generation
 + Console UI
 ***
+
 ### In Progress
 + Dungeon population
 + Character
@@ -9,6 +10,7 @@
 + Basic interactions (move, attack, equipment, items)
 + Basic AI (move, detect hero, attack)
 ***
+
 ### Future Plans
 * Improved AI for monsters
 * Quests
