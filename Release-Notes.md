@@ -19,4 +19,5 @@
 * Equipment sets and epic artifacts
 * Bosses
 * Web UI
+* Smart interaction system
 * Localization to different languages (as the beginning: Russian, Ukrainian, French, Polish)
